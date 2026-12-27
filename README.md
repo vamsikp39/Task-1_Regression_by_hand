@@ -39,9 +39,3 @@ The dataset is loaded using Scikit-learn, so a working internet connection is no
 
 ## Methods
 The notebook calculates the least-squares slope and intercept directly, verifies them against `sklearn.linear_model.LinearRegression`, plots the fitted line, calculates residuals as observed minus predicted, and visualizes residuals against fitted values.
-<<<<<<< HEAD
-
-## Important note
-This is an educational statistical exercise, not a medical prediction or diagnostic tool. The reported metrics are calculated on the training observations and should not be interpreted as out-of-sample performance.
-=======
->>>>>>> 08ea43dd43670bf763df07490232301b0eb27c76
